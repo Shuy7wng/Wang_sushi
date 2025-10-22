@@ -8,5 +8,6 @@ public class main {
         } catch (SQLException e) {
             System.err.println("Errore database" + e.getMessage());  // possono essere non gestite i RunTime
         }
+
     }
 }
