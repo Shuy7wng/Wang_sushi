@@ -6,7 +6,7 @@ public class main {
             Database db;
             db = new Database();
         } catch (SQLException e) {
-            System.err.println("Errore db" + e.getMessage());  // possono essere non gestite i RunTime
+            System.err.println("Errore database" + e.getMessage());  // possono essere non gestite i RunTime
         }
     }
 }
