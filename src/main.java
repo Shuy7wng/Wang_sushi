@@ -10,7 +10,9 @@ public class main {
         }
 
         db.insert("Udon ", 5 , 1);
+        System.out.println("Piatto inserito con successo");
         System.out.println(db.selectAll());
+
 
     }
 }

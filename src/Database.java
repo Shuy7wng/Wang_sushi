@@ -65,25 +65,15 @@ public class Database {
 
 
 
-        String query = "INSERT INTO menu(piatto, prezzo, quantita) VALUES ( ?, ?, ?)";
+        String query = "INSERT INTO menu(piatto,prezzo,quantita) VALUES ('" + piatto + "'," + prezzo + "," + quantita + ")";
 
         try {
             PreparedStatement statement = connection.prepareStatement(query);
-            statement.setString(1, piatto);
-            statement.setDouble(2, prezzo);
-            statement.setInt(3, quantita);
             statement.executeUpdate();
-
-
-
-
         } catch (SQLException e) {
-            System.err.println("Error in query: " + query);
+            System.err.println("Error in query: " + e.getMessage());
             return false;
         }
-
-
         return true;
-
     }
 }
