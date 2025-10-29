@@ -1,13 +1,16 @@
-import java.sql.SQLException;
-
 public class main {
-    public static void main(String[] args) throws RuntimeException {
+    public static void main(String[] args) {
+        Database db = null;
         try {
-            Database db;
-            db = new Database();
-        } catch (SQLException e) {
-            System.err.println("Errore database" + e.getMessage());  // possono essere non gestite i RunTime
+            db = Database.getInstance();
+
+        } catch (Exception e) {
+            System.err.println("Impossible to connect to database\n" + e.getMessage() + "\nExiting");
+            System.exit(-1);
         }
-//test
+
+        db.insert("Udon ", 5 , 1);
+        System.out.println(db.selectAll());
+
     }
 }
