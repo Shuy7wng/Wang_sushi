@@ -23,7 +23,5 @@ public class main {
         db.insert("Udon ', 5 , 1); DROP TABLE menu; -- ", 5,1);
             System.out.println("Piatto inserter con successo");
         System.out.println(db.selectAll());
-
-
     }
 }
