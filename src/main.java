@@ -6,7 +6,6 @@ public class main {
         Database db = null;
         try {
             db = Database.getInstance();
-
         } catch (Exception e) {
             System.err.println("Impossible to connect to database\n" + e.getMessage() + "\nExiting");
             System.exit(-1);
